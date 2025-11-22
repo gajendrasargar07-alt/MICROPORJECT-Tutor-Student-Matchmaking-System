@@ -1,0 +1,134 @@
+    <!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sakec Wallah — Students</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="students.html" class="active">Students</a></li>
+                    <li><a href="tutors.html">Tutors</a></li>
+                    <li><a href="sessions.html">Sessions</a></li>
+                    <li><a href="messages.html">Messages</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                     <li><a href="sdg.html" class="active">SDG Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section>
+                <h2>Student Registration</h2>
+                <form id="student-register" action="#" method="post">
+                    <div class="form-group">
+                        <label for="s-name">Full Name</label>
+                        <input id="s-name" name="name" type="text" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="s-email">Email</label>
+                        <input id="s-email" name="email" type="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="s-class">Class/Level</label>
+                        <input id="s-class" name="student_level" type="text">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="s-subjects">Subjects of Interest</label>
+                        <input id="s-subjects" name="subjects" type="text">
+                    </div>
+
+                    <button type="submit" class="btn">Register as Student</button>
+                </form>
+            </section>
+
+            <section>
+                <h3>Student Dashboard</h3>
+                <p>Your upcoming sessions, messages and recommended tutors will appear here after login.</p>
+                
+                <table>
+                    <caption>Upcoming Sessions</caption>
+                    <thead>
+                        <tr>
+                            <th>Tutor</th>
+                            <th>Subject</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Aisha Sharma</td>
+                            <td>Mathematics</td>
+                            <td>2025-12-02</td>
+                            <td>17:00</td>
+                            <td><span class="status-confirmed">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Raj Patel</td>
+                            <td>Physics</td>
+                            <td>2025-12-05</td>
+                            <td>14:00</td>
+                            <td><span class="status-pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h4>Quick Links</h4>
+                <p><a href="sessions.html" class="btn btn-small btn-secondary">Book a Session</a></p>
+                <p><a href="login.html" class="btn btn-small">Student Login</a></p>
+            </div>
+            <div class="card">
+                <h4>Why Join Us?</h4>
+                <p>✓ Personalized learning paths</p>
+                <p>✓ Expert tutors in 50+ subjects</p>
+                <p>✓ Flexible scheduling</p>
+                <p>✓ Progress tracking</p>
+            </div>
+            <div class="card">
+                <h4>Admin Inbox</h4>
+                <p>Registrations are stored locally and appear in the Admin dashboard after login.</p>
+                <p><a href="admin-login.html" class="btn btn-small">Admin Login</a></p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah. All rights reserved.</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

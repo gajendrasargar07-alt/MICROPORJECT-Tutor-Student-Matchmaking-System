@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sakec Wallah — Sessions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="students.html">Students</a></li>
+                    <li><a href="tutors.html">Tutors</a></li>
+                    <li><a href="sessions.html" class="active">Sessions</a></li>
+                    <li><a href="messages.html">Messages</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                     <li><a href="sdg.html" class="active">SDG Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section>
+                <h2>Book a Session</h2>
+                <form id="session-booking" action="#" method="post">
+                    <div class="form-group">
+                        <label for="booking-student">Student</label>
+                        <select id="booking-student" name="student" required>
+                            <option value="">-- select student --</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-tutor">Tutor</label>
+                        <select id="booking-tutor" name="tutor" required>
+                            <option value="">-- select tutor --</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-subject">Subject</label>
+                        <input id="booking-subject" name="subject" type="text" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-date">Date</label>
+                        <input id="booking-date" name="date" type="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-time">Time</label>
+                        <input id="booking-time" name="time" type="time" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-notes">Additional Notes</label>
+                        <textarea id="booking-notes" name="notes" rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Request Session</button>
+                </form>
+            </section>
+
+            <section>
+                <h3>Manage Sessions</h3>
+                <table id="sessions-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Student</th>
+                            <th>Tutor</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mathematics - Algebra</td>
+                            <td>Rohit Kumar</td>
+                            <td>Aisha Sharma</td>
+                            <td>2025-12-02</td>
+                            <td>17:00</td>
+                            <td><span class="status-confirmed">Confirmed</span></td>
+                            <td>
+                                <button class="btn btn-small" onclick="updateSessionStatus('sample1', 'Confirmed')">Confirm</button>
+                                <button class="btn btn-small btn-secondary" onclick="updateSessionStatus('sample1', 'Cancelled')">Cancel</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h4>Upcoming Sessions</h4>
+                <p>Track your confirmed sessions and receive reminders here.</p>
+                <div id="upcoming-sessions">
+                    <div class="card">
+                        <strong>Mathematics with Aisha</strong>
+                        <p>Dec 2, 2025 | 5:00 PM</p>
+                        <span class="status-confirmed">Confirmed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h4>Session Tips</h4>
+                <p>• Prepare questions in advance</p>
+                <p>• Test your audio/video equipment</p>
+                <p>• Find a quiet, well-lit space</p>
+                <p>• Have materials ready</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

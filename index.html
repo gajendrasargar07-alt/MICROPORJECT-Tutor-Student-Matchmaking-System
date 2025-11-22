@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sakec Wallah — Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="students.html">Students</a></li>
+                    <li><a href="tutors.html">Tutors</a></li>
+                    <li><a href="sessions.html">Sessions</a></li>
+                    <li><a href="messages.html">Messages</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                     <li><a href="sdg.html" class="active">SDG Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section>
+                <h2>Welcome to Sakec Wallah</h2>
+                <p>Experience the future of tutoring with our advanced platform connecting students and tutors through cutting-edge technology.</p>
+                <p>
+                    <a href="students.html" class="btn">I'm a Student</a>
+                    <a href="tutors.html" class="btn btn-secondary">I'm a Tutor</a>
+                </p>
+            </section>
+
+            <section>
+                <h3>Find Your Perfect Tutor</h3>
+                <form action="#" method="get">
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input id="subject" name="subject" type="text" placeholder="Enter subject...">
+                    </div>
+                    <div class="form-group">
+                        <label for="level">Level</label>
+                        <select id="level" name="level">
+                            <option value="">Any Level</option>
+                            <option value="high-school">High School</option>
+                            <option value="college">College</option>
+                            <option value="university">University</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">
+                        <i class="fas fa-search"></i> Search Tutors
+                    </button>
+                </form>
+            </section>
+
+            <section>
+                <h3>How It Works</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div class="card">
+                        <h4><i class="fas fa-user-plus"></i> Register</h4>
+                        <p>Create your student or tutor account in seconds</p>
+                    </div>
+                    <div class="card">
+                        <h4><i class="fas fa-search"></i> Find Match</h4>
+                        <p>Connect with the perfect tutor or student</p>
+                    </div>
+                    <div class="card">
+                        <h4><i class="fas fa-calendar-check"></i> Book Session</h4>
+                        <p>Schedule your learning sessions easily</p>
+                    </div>
+                    <div class="card">
+                        <h4><i class="fas fa-rocket"></i> Learn & Grow</h4>
+                        <p>Achieve your academic goals with expert guidance</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h4>Quick Actions</h4>
+                <p><a class="btn btn-small" href="sessions.html">Book a Session</a></p>
+                <p><a class="btn btn-small btn-secondary" href="admin-login.html">Admin Login</a></p>
+            </div>
+            <div class="card">
+                <h4>Platform Stats</h4>
+                <p><strong>150+</strong> Active Tutors</p>
+                <p><strong>500+</strong> Happy Students</p>
+                <p><strong>95%</strong> Success Rate</p>
+            </div>
+            <div class="card">
+                <h4>Featured Tutor</h4>
+                <p><strong>Dr. Sharma</strong> - Physics Expert</p>
+                <p>15 years experience | 4.9★ rating</p>
+                <a href="sessions.html" class="btn btn-small">Book Now</a>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah. All rights reserved. | The Future of Learning</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

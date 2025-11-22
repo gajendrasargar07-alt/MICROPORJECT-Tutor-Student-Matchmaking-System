@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sakec Wallah — Admin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH — ADMIN</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="students.html">Students</a></li>
+                    <li><a href="tutors.html">Tutors</a></li>
+                    <li><a href="sessions.html">Sessions</a></li>
+                    <li><a href="messages.html">Messages</a></li>
+                    <li><a href="admin.html" class="active">Admin</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="sdg.html" class="active">SDG Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section>
+                <h2>Admin Dashboard</h2>
+                <div id="admin-dashboard">
+
+                </div>
+            </section>
+
+            <section>
+                <h3>Admin Settings</h3>
+                <p>Change admin password (stored in browser localStorage). For production use, implement proper
+                    server-side authentication.</p>
+                <form id="change-password-form">
+                    <div class="form-group">
+                        <label for="old">Current Password</label>
+                        <input id="old" name="old" type="password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="new">New Password</label>
+                        <input id="new" name="new" type="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-small">Change Password</button>
+                </form>
+            </section>
+
+            <section>
+                <h3>System Information</h3>
+                <div class="card">
+                    <p><strong>Platform Version:</strong> Sakec Wallah v2.0</p>
+                    <p><strong>Storage Method:</strong> Browser LocalStorage</p>
+                    <p><strong>Last Backup:</strong> <span id="last-backup">Never</span></p>
+
+                </div>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h4>Admin Actions</h4>
+                <p><a href="admin-login.html" class="btn btn-small btn-secondary">Login Page</a></p>
+                <p><a href="admin-logout.html" class="btn btn-small btn-secondary">Logout</a></p>
+            </div>
+            <div class="card">
+                <h4>Data Management</h4>
+                <p>Export all data as CSV for backup or analysis.</p>
+                <p>Clear all data to reset the application (irreversible).</p>
+            </div>
+            <div class="card">
+                <h4>Quick Stats</h4>
+                <div id="quick-stats">
+
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah | Admin Dashboard</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

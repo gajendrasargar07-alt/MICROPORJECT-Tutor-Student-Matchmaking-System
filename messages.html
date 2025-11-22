@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sakec Wallah — Messages</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="students.html">Students</a></li>
+                    <li><a href="tutors.html">Tutors</a></li>
+                    <li><a href="sessions.html">Sessions</a></li>
+                    <li><a href="messages.html" class="active">Messages</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                     <li><a href="sdg.html" class="active">SDG Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section>
+                <h2>Messages</h2>
+                <div class="message-list" id="messages-container">
+                    <div class="message">
+                        <p><strong>Aisha (Tutor):</strong> Hi Rohit, I've shared additional practice problems for our next algebra session. Please review them before we meet.</p>
+                        <p class="meta">2025-11-10 09:25</p>
+                    </div>
+                    <div class="message">
+                        <p><strong>Dr. Sharma (Tutor):</strong> Great progress on the physics concepts! Let's focus on electromagnetism in our next session.</p>
+                        <p class="meta">2025-11-08 14:30</p>
+                    </div>
+                </div>
+
+                <form id="message-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="msg-to">To</label>
+                        <select id="msg-to" name="to" required>
+                            <option value="">-- Select Recipient --</option>
+                            <option value="t1">Aisha (Tutor)</option>
+                            <option value="t2">Dr. Sharma (Tutor)</option>
+                            <option value="s1">Rohit (Student)</option>
+                            <option value="s2">Priya (Student)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="msg-body">Message</label>
+                        <textarea id="msg-body" name="body" rows="4" required placeholder="Type your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h4>Recent Contacts</h4>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid rgba(0, 247, 255, 0.1);">
+                        <span>Aisha Sharma</span>
+                        <span class="status-confirmed">Online</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid rgba(0, 247, 255, 0.1);">
+                        <span>Dr. Sharma</span>
+                        <span class="status-pending">Away</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0;">
+                        <span>Raj Patel</span>
+                        <span class="status-cancelled">Offline</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h4>Notifications</h4>
+                <p>Student and tutor registration notifications are stored locally and visible to admin after login.</p>
+                <p>Message notifications will appear here when you receive new messages.</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

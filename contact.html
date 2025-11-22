@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sakec Wallah — Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="students.html">Students</a></li>
+                    <li><a href="tutors.html">Tutors</a></li>
+                    <li><a href="sessions.html">Sessions</a></li>
+                    <li><a href="messages.html">Messages</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                     <li><a href="sdg.html" class="active">SDG Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section>
+                <h2>Contact Us</h2>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+                    <div class="card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Our Location</h3>
+                        <address>
+                            <strong>Sakec Wallah Institute</strong><br>
+                            123 Learning Lane<br>
+                            Mumbai, Maharashtra — 400001<br>
+                            India
+                        </address>
+                    </div>
+                    
+                    <div class="card">
+                        <h3><i class="fas fa-clock"></i> Office Hours</h3>
+                        <ul style="list-style: none;">
+                            <li>Monday – Friday: 09:00 — 19:00</li>
+                            <li>Saturday: 10:00 — 17:00</li>
+                            <li>Sunday: Closed</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h3><i class="fas fa-phone"></i> Contact Info</h3>
+                        <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+                        <p>Email: <a href="mailto:contact@sakecwallah.com">contact@sakecwallah.com</a></p>
+                        <p>Support: <a href="mailto:support@sakecwallah.com">support@sakecwallah.com</a></p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Send Us a Message</h3>
+                <form id="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="c-name">Your Name *</label>
+                        <input id="c-name" name="name" type="text" required autocomplete="name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="c-email">Email Address *</label>
+                        <input id="c-email" name="email" type="email" required autocomplete="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="c-phone">Phone Number</label>
+                        <input id="c-phone" name="phone" type="tel" autocomplete="tel">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="c-subject">Subject</label>
+                        <input id="c-subject" name="subject" type="text">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="c-message">Message *</label>
+                        <textarea id="c-message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h4>Emergency Support</h4>
+                <p>For urgent technical issues during sessions, contact our 24/7 support line:</p>
+                <p><strong>+91 98765 43211</strong></p>
+            </div>
+            <div class="card">
+                <h4>Follow Us</h4>
+                <div style="display: flex; gap: 1rem; font-size: 1.5rem;">
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-instagram"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="card">
+                <h4>FAQ</h4>
+                <p>Check our <a href="#">Frequently Asked Questions</a> for quick answers to common queries about our platform and services.</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah — Transforming Education Through Technology</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

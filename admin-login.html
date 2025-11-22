@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Login — Sakec Wallah</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">SAKEC WALLAH — ADMIN</div>
+            </div>
+        </div>
+    </header>
+
+    <main style="max-width: 500px; margin: 3rem auto; padding: 0 2rem;">
+        <div class="main-content">
+            <h2>Admin Login</h2>
+            <p>Enter admin password to access the admin dashboard.</p>
+            
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="pw">Admin Password</label>
+                    <input id="pw" name="password" type="password" required>
+                </div>
+                <button type="submit" class="btn">Log In</button>
+            </form>
+            
+            <div style="margin-top: 1.5rem; padding: 1rem; background: rgba(255, 255, 255, 0.05); border-radius: 8px;">
+                <p style="font-size: 0.9rem; color: var(--light); opacity: 0.8;">
+                    <strong>Default Password:</strong> admin123<br>
+                    Change this immediately after first login in the Admin > Settings section.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sakec Wallah | Admin Portal</p>
+    </footer>
+
+    <div class="toast" id="sw-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
